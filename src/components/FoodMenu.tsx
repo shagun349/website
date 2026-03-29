@@ -27,7 +27,7 @@ export default function FoodMenu() {
                 <div className="text-center mb-12 shrink-0">
                     <p className="text-brand-gold text-xs uppercase tracking-widest mb-4">Culinary Canvas</p>
                     <h2 className="font-serif text-5xl md:text-7xl text-brand-cream max-w-3xl mx-auto leading-tight">
-                        The Tasting <span className="italic">Menu</span>
+                        The <span className="italic">Menu</span>
                     </h2>
                 </div>
 

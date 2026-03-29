@@ -7,7 +7,7 @@ import SignatureCocktails from "@/components/SignatureCocktails";
 import DeconstructedDishes from "@/components/DeconstructedDishes";
 import Crossover from "@/components/Crossover";
 import Legacy from "@/components/Legacy";
-import AtHome from "@/components/AtHome";
+
 import Footer from "@/components/Footer";
 
 export default function Home() {
@@ -22,7 +22,7 @@ export default function Home() {
       <FoodMenu />
       <SignatureCocktails />
       <Legacy />
-      <AtHome />
+
       <Footer />
     </main>
   );

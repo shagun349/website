@@ -29,6 +29,7 @@ export default function Navbar() {
     });
 
     const navLinks = [
+        { name: "Menu", href: "/menu" },
         { name: "Cocktails", href: "#cocktails" },
         { name: "Bar Bites", href: "#bites" },
         { name: "The Experience", href: "#experience" },

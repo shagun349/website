@@ -12,7 +12,7 @@
   --color-brand-forest: #014421;
   --color-brand-white: #ffffff;
 
-  --font-serif: var(--font-cormorant), var(--font-playfair);
+  --font-serif: var(--font-playfair), var(--font-cormorant);
   --font-sans: var(--font-montserrat), var(--font-inter);
 }
 
@@ -36,4 +36,13 @@
 
 .border-gold {
   border-color: var(--color-brand-gold);
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }

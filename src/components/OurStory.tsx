@@ -18,7 +18,7 @@ export default function OurStory() {
         <section ref={sectionRef} className="relative h-[200vh] bg-[#1c1310] overflow-visible" style={{ position: "relative" }}>
             <div className="sticky top-0 h-screen w-full flex items-center justify-center overflow-hidden">
 
-                {/* The Base Raw Layer: Mimicking grainy clay texture using CSS backgrounds */}
+                {/* The Base Raw Layer */}
                 <div className="absolute inset-0 w-full h-full flex flex-col items-center justify-center z-0"
                     style={{
                         background: 'radial-gradient(circle at center, #2e1d16 0%, #1c1310 100%)',
